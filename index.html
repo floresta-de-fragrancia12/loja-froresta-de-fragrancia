@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Floresta de Fragrância</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="home-page">
+
+<!-- Decorações de Fundo -->
+<div class="background-decorations">
+  <div class="leaf leaf1"></div>
+  <div class="leaf leaf2"></div>
+  <div class="leaf leaf3"></div>
+  <div class="leaf leaf4"></div>
+  <div class="leaf leaf5"></div>
+  <div class="flower flower-red1"></div>
+  <div class="flower flower-red2"></div>
+  <div class="flower flower-red3"></div>
+</div>
+
+<header>
+  <div class="header-content">
+    <span class="header-title">Floresta de Fragrância</span>
+  </div>
+  <div class="header-subtitle">Revista Premium de Cosméticos</div>
+  <nav class="header-nav">
+    <a href="index.html" class="active">
+      <svg viewBox="0 0 24 24"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
+      Início
+    </a>
+    <a href="destaques.html">
+      <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+      Destaques
+    </a>
+  </nav>
+</header>
+
+<div class="container">
+
+  <!-- Barra de Pesquisa -->
+  <div class="search-container">
+    <svg class="search-icon" viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+    <input type="text" id="search-bar" placeholder="Buscar produto pelo nome...">
+  </div>
+
+  <!-- Área Mulheres -->
+  <div class="section-title">Perfumes</div>
+  <div class="section-wrapper">
+    <div class="carousel-container">
+      <div id="carousel-perfumes" class="carousel-wrapper"></div>
+      <div class="carousel-buttons">
+        <button class="carousel-btn prev" id="prevWomenBtn">‹</button>
+
+        <button class="carousel-btn next" id="nextWomenBtn">›</button>
+      </div>
+    </div>
+    <div class="section-decoration">
+      <img src="img/flo.jpeg" alt="Perfume decorativo" class="spinning-perfume" loading="lazy" decoding="async" width="150" height="150">
+    </div>
+  </div>
+
+  <!-- Área Sabonetes -->
+  <div class="section-title">Sabonetes</div>
+  <div class="section-wrapper">
+    <div class="carousel-container">
+      <div id="carousel-sabonetes" class="carousel-wrapper"></div>
+      <div class="carousel-buttons">
+        <button class="carousel-btn prev" id="prevSaboneteBtn">‹</button>
+        <button class="carousel-btn next" id="nextSaboneteBtn">›</button>
+      </div>
+    </div>
+    <div class="section-decoration">
+      <img src="img/flo.jpeg" alt="Perfume decorativo" class="spinning-perfume" loading="lazy" decoding="async" width="150" height="150">
+    </div>
+  </div>
+  
+  <!-- Área Hidratantes -->
+  <div class="section-title">Hidratantes</div>
+  <div class="section-wrapper">
+    <div class="carousel-container">
+      <div id="carousel-hidratantes" class="carousel-wrapper"></div>
+      <div class="carousel-buttons">
+        <button class="carousel-btn prev" id="prevHidratanteBtn">‹</button>
+        <button class="carousel-btn next" id="nextHidratanteBtn">›</button>
+      </div>
+    </div>
+    <div class="section-decoration">
+      <img src="img/flo.jpeg" alt="Perfume decorativo" class="spinning-perfume" loading="lazy" decoding="async" width="150" height="150">
+    </div>
+  </div>
+
+  <!-- Área Capilares -->
+  <div class="section-title">Cremes Capilares</div>
+  <div class="section-wrapper">
+    <div class="carousel-container">
+      <div id="carousel-capilares" class="carousel-wrapper"></div>
+      <div class="carousel-buttons">
+        <button class="carousel-btn prev" id="prevKidsBtn">‹</button>
+
+        <button class="carousel-btn next" id="nextKidsBtn">›</button>
+      </div>
+    </div>
+    <div class="section-decoration">
+      <img src="img/flo.jpeg" alt="Perfume decorativo" class="spinning-perfume" loading="lazy" decoding="async" width="150" height="150">
+    </div>
+  </div>
+
+  <!-- Área Banho Infantil -->
+  <div class="section-title">Banho Infantil</div>
+  <div class="section-wrapper">
+    <div class="carousel-container">
+      <div id="carousel-infantil" class="carousel-wrapper"></div>
+      <div class="carousel-buttons">
+        <button class="carousel-btn prev" id="prevInfantilBtn">‹</button>
+        <button class="carousel-btn next" id="nextInfantilBtn">›</button>
+      </div>
+    </div>
+    <div class="section-decoration">
+      <img src="img/flo.jpeg" alt="Perfume decorativo" class="spinning-perfume" loading="lazy" decoding="async" width="150" height="150">
+    </div>
+  </div>
+
+</div>
+
+<!-- Modal de Detalhes do Produto -->
+<div id="product-modal" class="modal-container">
+  <div class="modal-content">
+    <button id="modal-close-btn" class="modal-close-btn">&times;</button>
+    <img id="modal-img" src="" alt="Imagem do Produto" class="modal-product-img" width="450" height="220">
+    <div class="modal-product-details">
+      <h3 id="modal-name">Nome do Produto</h3>
+      <p id="modal-desc">Descrição detalhada do produto.</p>
+      <div id="modal-price">R$ 0,00</div>
+      <button id="modal-buy-btn" class="buy-btn">Adicionar ao Carrinho</button>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-content">
+    <div class="footer-section">
+      <h4>Contato</h4>
+      <p>Email:florestadefragranciasfragrancia@gmail.com</p>
+      <p>Telefone: (55) 81 97914-1462</p>
+    </div>
+    <div class="footer-section">
+      <h4>Redes Sociais</h4>
+      <div class="social-links">
+        <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5M12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10m0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/></svg></a>
+        <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M12 2.04C6.5 2.04 2 6.53 2 12.06c0 5.52 4.5 10.02 10 10.02s10-4.5 10-10.02C22 6.53 17.5 2.04 12 2.04zM16 12.5h-2.5v6h-3v-6H9v-2.5h1.5V8.5c0-1.5 1-2.5 2.5-2.5H15v2.5h-1.5c-.5 0-.5.5-.5 1v1h2.5L16 12.5z"/></svg></a>
+      </div>
+    </div>
+    <div class="footer-section">
+      <h4>Navegação</h4>
+      <a href="index.html">Início</a>
+      <a href="destaques.html">Destaques</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy;  Floresta de Fragrância. Todos os direitos reservados.</p>
+  </div>
+</footer>
+
+<!-- Botão WhatsApp -->
+<a href="https://api.whatsapp.com/send?phone=5581979141462&text=Olá!%20Tenho%20interesse%20nos%20produtos%20de%20cosméticos." target="_blank" aria-label="Contato WhatsApp" class="whatsapp-btn">
+  <span class="cart-counter" style="display: none;">0</span>
+  <svg viewBox="0 0 24 24" aria-hidden="true">
+    <path d="M20.52 3.48a11.923 11.923 0 0 0-17.1 16.92l-1.42 4.58 4.67-1.23a11.911 11.911 0 0 0 13.42-20.27zm-8.39 15.4a8.817 8.817 0 0 1-4.76-1.43l-.34-.21-2.83.74.75-2.75-.22-.35a8.823 8.823 0 0 1 7.4-13.3 8.819 8.819 0 0 1 8.81 8.82 8.805 8.805 0 0 1-8.59 8.68zM16 13.4c-.25-.13-1.5-.73-1.73-.81s-.41-.13-.58.13-.67.81-.82.98-.3.2-.55.07a7.04 7.04 0 0 1-2.07-1.3 7.98 7.98 0 0 1-1.48-1.82c-.16-.27 0-.41.13-.54s.28-.31.42-.47a3.58 3.58 0 0 0 .42-.7c.14-.25.07-.46 0-.62-.07-.13-.58-1.41-.8-1.94s-.42-.44-.58-.45-.43-.01-.66-.01a1.16 1.16 0 0 0-.85.4 3.57 3.57 0 0 0-1.27 2.94c0 1.71.83 3.37 1.88 4.57a8.33 8.33 0 0 0 3.39 2.62 5.33 5.33 0 0 0 2.55.4 3.93 3.93 0 0 0 2.41-1.42 3.26 3.26 0 0 0 .95-1.78c.07-.13.07-.25.04-.35a.3.3 0 0 0-.42-.21z"/>
+  </svg>
+</a>
+
+<!-- Chatbot -->
+<div class="chatbot-toggler" id="chatbot-toggler">
+  <svg viewBox="0 0 24 24"><path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm-2 12H6v-2h12v2zm0-3H6V9h12v2zm0-3H6V6h12v2z"/></svg>
+</div>
+<div class="chatbot-window" id="chatbot-window">
+  <div class="chat-header">
+    <img src="img/flo.jpeg" alt="Perfil do Assistente" class="chat-profile-img" width="40" height="40">
+    Assistente Virtual
+  </div>
+  <div class="chat-body" id="chat-body">
+    <!-- As mensagens do chat serão inseridas aqui -->
+  </div>
+</div>
+
+<script src="main.js" defer></script>
+
+</body>
+</html>

@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Destaques - Floresta de Fragrância</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="destaques-page">
+
+<header>
+  <div class="header-content">
+    <img src=" imagem produtos/floresta123/homem.jpeg " alt="Logo da Marca" class="header-logo" width="56" height="56">
+    <span class="header-title">Floresta de Fragrância</span>
+  </div>
+  <div class="header-subtitle">Revista Premium de Cosméticos</div>
+  <nav class="header-nav">
+    <a href="index.html">Início</a>
+    <a href="destaques.html" class="active">Destaques</a>
+  </nav>
+</header>
+
+<main class="container">
+  <h1 class="page-title">Nossos Destaques</h1>
+
+  
+
+  <div class="highlights-grid">
+    <!-- Exemplo de produto em destaque -->
+    <div class="highlight-card" data-category="feminino">
+      <img src=" imagem produtos/floresta123/lunairres.jpeg " alt="Mistério Oriental" loading="lazy" decoding="async" width="250" height="200">
+      <div class="highlight-content">
+        <h3>Mistério Oriental</h3>
+        <p>Uma fragrância com especiarias sedutoras que captura a essência de terras distantes. Perfeito para noites inesquecíveis.</p>
+        <div class="highlight-actions">
+          <button class="action-btn like-btn">
+            <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+            <span>Curtir</span><span class="like-count">0</span>
+          </button>
+          <button class="action-btn comment-btn">
+            <svg viewBox="0 0 24 24"><path d="M21.99 4c0-1.1-.89-2-1.99-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h14l4 4-.01-18z"/></svg>
+            <span>Comentar</span>
+          </button>
+        </div>
+        <div class="comment-section">
+          <div class="comment-input-area">
+            <textarea class="comment-input" placeholder="Escreva seu comentário..." maxlength="150"></textarea>
+            <div class="char-counter">0 / 150</div>
+            <button class="submit-comment-btn">Publicar</button>
+          </div>
+          <ul class="comments-list">
+            <!-- Comentários serão adicionados aqui via JS -->
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="highlight-card" data-category="masculino">
+      <img src=" imagem produtos/floresta123/una.jpeg " alt="Aroma Selvagem e radiante" loading="lazy" decoding="async" width="250" height="200">
+      <div class="highlight-content">
+        <h3>Aroma Selvagem</h3>
+        <p>Com notas amadeiradas marcantes, este perfume é a escolha do homem moderno e confiante. Uma assinatura de poder e elegância.</p>
+        <div class="highlight-actions">
+          <button class="action-btn like-btn">
+            <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+            <span>Curtir</span><span class="like-count">0</span>
+          </button>
+          <button class="action-btn comment-btn">
+            <svg viewBox="0 0 24 24"><path d="M21.99 4c0-1.1-.89-2-1.99-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h14l4 4-.01-18z"/></svg>
+            <span>Comentar</span>
+          </button>
+        </div>
+        <div class="comment-section">
+          <div class="comment-input-area">
+            <textarea class="comment-input" placeholder="Escreva seu comentário..." maxlength="150"></textarea>
+            <div class="char-counter">0 / 150</div>
+            <button class="submit-comment-btn">Publicar</button>
+          </div>
+          <ul class="comments-list">
+            <!-- Comentários serão adicionados aqui via JS -->
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="highlight-card" data-category="infantil">
+      <img src=" imagem produtos/floresta123/essecial.jpeg  " alt="Brilho de Sol" loading="lazy" decoding="async" width="250" height="200">
+      <div class="highlight-content">
+        <h3>Brilho de Sol</h3>
+        <p>Alegre e vibrante, esta fragrância infantil captura a energia do verão. Uma explosão de felicidade para os pequenos.</p>
+        <div class="highlight-actions">
+          <button class="action-btn like-btn">
+            <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+            <span>Curtir</span><span class="like-count">0</span>
+          </button>
+          <button class="action-btn comment-btn">
+            <svg viewBox="0 0 24 24"><path d="M21.99 4c0-1.1-.89-2-1.99-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h14l4 4-.01-18z"/></svg>
+            <span>Comentar</span>
+          </button>
+        </div>
+        <div class="comment-section">
+          <div class="comment-input-area">
+            <textarea class="comment-input" placeholder="Escreva seu comentário..." maxlength="150"></textarea>
+            <div class="char-counter">0 / 150</div>
+            <button class="submit-comment-btn">Publicar</button>
+          </div>
+          <ul class="comments-list">
+            <!-- Comentários serão adicionados aqui via JS -->
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="highlight-card" data-category="feminino">
+      <img src=" imagem produtos/floresta123/ekos perf.jpeg " alt="Charme de Lavanda" loading="lazy" decoding="async" width="250" height="200">
+      <div class="highlight-content">
+        <h3>Charme de Lavanda</h3>
+        <p>Uma fragrância calmante e relaxante, ideal para momentos de paz e tranquilidade. Um clássico atemporal.</p>
+        <div class="highlight-actions">
+          <button class="action-btn like-btn">
+            <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+            <span>Curtir</span><span class="like-count">0</span>
+          </button>
+          <button class="action-btn comment-btn">
+            <svg viewBox="0 0 24 24"><path d="M21.99 4c0-1.1-.89-2-1.99-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h14l4 4-.01-18z"/></svg>
+            <span>Comentar</span>
+          </button>
+        </div>
+        <div class="comment-section">
+          <div class="comment-input-area">
+            <textarea class="comment-input" placeholder="Escreva seu comentário..." maxlength="150"></textarea>
+            <div class="char-counter">0 / 150</div>
+            <button class="submit-comment-btn">Publicar</button>
+          </div>
+          <ul class="comments-list">
+            <!-- Comentários serão adicionados aqui via JS -->
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="highlight-card" data-category="masculino">
+      <img src=" imagem produtos/floresta123/kaiak.jpeg " alt="Força do Cedro" loading="lazy" decoding="async" width="250" height="200">
+      <div class="highlight-content">
+        <h3>Força do Cedro</h3>
+        <p>Intensidade e sofisticação em um perfume amadeirado que exala confiança. Para homens que deixam sua marca.</p>
+        <div class="highlight-actions">
+          <button class="action-btn like-btn">
+            <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+            <span>Curtir</span><span class="like-count">0</span>
+          </button>
+          <button class="action-btn comment-btn">
+            <svg viewBox="0 0 24 24"><path d="M21.99 4c0-1.1-.89-2-1.99-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h14l4 4-.01-18z"/></svg>
+            <span>Comentar</span>
+          </button>
+        </div>
+        <div class="comment-section">
+          <div class="comment-input-area">
+            <textarea class="comment-input" placeholder="Escreva seu comentário..." maxlength="150"></textarea>
+            <div class="char-counter">0 / 150</div>
+            <button class="submit-comment-btn">Publicar</button>
+          </div>
+          <ul class="comments-list">
+            <!-- Comentários serão adicionados aqui via JS -->
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="highlight-card" data-category="infantil">
+      <img src=" imagem produtos/floresta123/bebe.jpeg " alt="serie mamãe e bebe" loading="lazy" decoding="async" width="250" height="200">
+      <div class="highlight-content">
+        <h3>Doce Algodão</h3>
+        <p>Leve e adocicado como algodão doce, este perfume infantil é pura diversão e ternura em um frasco.</p>
+        <div class="highlight-actions">
+          <button class="action-btn like-btn">
+            <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+            <span>Curtir</span><span class="like-count">0</span>
+          </button>
+          <button class="action-btn comment-btn">
+            <svg viewBox="0 0 24 24"><path d="M21.99 4c0-1.1-.89-2-1.99-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h14l4 4-.01-18z"/></svg>
+            <span>Comentar</span>
+          </button>
+        </div>
+        <div class="comment-section">
+          <div class="comment-input-area">
+            <textarea class="comment-input" placeholder="Escreva seu comentário..." maxlength="150"></textarea>
+            <div class="char-counter">0 / 150</div>
+            <button class="submit-comment-btn">Publicar</button>
+          </div>
+          <ul class="comments-list">
+            <!-- Comentários serão adicionados aqui via JS -->
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</main>
+
+<footer>
+  <div class="footer-content">
+    <div class="footer-section">
+      <h4>Contato</h4>
+      <p>Email: florestadefragranciasfragrancia@gmail.com</p>
+      <p>Telefone: (81) 81 97914-1462</p>
+    </div>
+    <div class="footer-section">
+      <h4>Redes Sociais</h4>
+      <div class="social-links">
+        <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5M12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10m0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/></svg></a>
+        <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M12 2.04C6.5 2.04 2 6.53 2 12.06c0 5.52 4.5 10.02 10 10.02s10-4.5 10-10.02C22 6.53 17.5 2.04 12 2.04zM16 12.5h-2.5v6h-3v-6H9v-2.5h1.5V8.5c0-1.5 1-2.5 2.5-2.5H15v2.5h-1.5c-.5 0-.5.5-.5 1v1h2.5L16 12.5z"/></svg></a>
+      </div>
+    </div>
+    <div class="footer-section">
+      <h4>Navegação</h4>
+      <a href="index.html">Início</a>
+      <a href="destaques.html">Destaques</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2024 Floresta de Fragrância. Todos os direitos reservados.</p>
+  </div>
+</footer>
+
+<script src="destaques.js" defer></script>
+</body>
+</html>
